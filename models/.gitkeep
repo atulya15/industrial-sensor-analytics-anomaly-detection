@@ -1,0 +1,2 @@
+# Trained model binaries (generate with scripts/export_artifacts.py)
+models/*.joblib

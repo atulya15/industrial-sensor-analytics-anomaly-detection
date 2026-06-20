@@ -1,0 +1,35 @@
+# Competition / local data (do not commit)
+*.parquet
+train.parquet
+test.parquet
+sample_submission.parquet
+
+# Generated submissions
+submission.csv
+submission*.csv
+
+# Colab duplicate (large embedded outputs)
+anomaly_detection_colab.ipynb
+
+# Trained model binaries (generate with scripts/export_artifacts.py)
+models/*.joblib
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
